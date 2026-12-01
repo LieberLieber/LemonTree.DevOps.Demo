@@ -1,4 +1,4 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" id="mainSvg" width="557" height="679" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" id="mainSvg" width="597" height="679" xmlns="http://www.w3.org/2000/svg">
   <style type="text/css"><![CDATA[
 		
 .diag-highlight.ds-unmodified span { color: darkgray !important; }
@@ -433,12 +433,12 @@
     </g>
   </defs>
   <g id="viewport" transform="translate(0.5,0.5)">
-    <g style="" id="{8F4BE387-1011-A2A2-BE44-2BC86B6BF1C5}" transform="translate(10, 10)" class="element uml-Package ds-new ds-new diag-highlight" data-diagram-object-guid="{47115aef-0893-6f72-b404-bee716c04379}">
-      <rect x="0" y="0" width="537" height="657" style="fill:none" class="main-shape" />
+    <g style="" id="{8F4BE387-1011-A2A2-BE44-2BC86B6BF1C5}" transform="translate(10, 10)" class="element uml-Package ds-unmodified diag-highlight" data-diagram-object-guid="{47115aef-0893-6f72-b404-bee716c04379}">
+      <rect x="0" y="0" width="577" height="657" style="fill:none" class="main-shape" />
       <polygon points="0,0 199.03027,0 199.03027,5 186.03027,19 0,19" />
       <text x="3" y="12" style="font-weight: bold; fill:black; stroke:none">[package] Window Controller ECU</text>
     </g>
-    <g style="" id="{A1A3A13E-2A6C-19DA-B89B-6907D09ABD72}" transform="translate(294, 43)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{30383029-4613-16d2-5906-652cd5a220e5}">
+    <g style="" id="{A1A3A13E-2A6C-19DA-B89B-6907D09ABD72}" transform="translate(294, 43)" class="element uml-Class ds-subelementmodified diag-highlight" data-diagram-object-guid="{30383029-4613-16d2-5906-652cd5a220e5}">
       <rect x="0" y="0" width="211" height="198" style="" class="main-shape" />
       <foreignObject width="211" height="198" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
@@ -454,7 +454,7 @@
                 <i>ports</i>
               </p>
               <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:CAN_Bus</p>
-              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:powerSupply</p>
+              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:power</p>
               <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:LIN</p>
             </div>
             <div class="part-separator">
@@ -483,7 +483,7 @@
       </foreignObject>
       <use xlink:href="#compositeDiagramIcon" transform="translate(186,183)" />
     </g>
-    <g style="" id="{AED24407-CBB0-EC30-A6B2-50BDBF31E3AB}" transform="translate(259, 437)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{584def1e-9ec1-582c-fbb8-4ea29ded2733}">
+    <g style="" id="{AED24407-CBB0-EC30-A6B2-50BDBF31E3AB}" transform="translate(259, 437)" class="element uml-Class ds-unmodified diag-highlight" data-diagram-object-guid="{584def1e-9ec1-582c-fbb8-4ea29ded2733}">
       <rect x="0" y="0" width="90" height="70" style="" class="main-shape" />
       <foreignObject width="90" height="70" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
@@ -491,14 +491,14 @@
             <span class="stereotype part-object-stereotype" xmlns="http://www.w3.org/1999/xhtml">block</span>
           </p>
           <p class="text-center part-object-name" style="margin-top:0px;margin-bottom:2px;text-decoration:none;">
-            <b>ECU_PowerSupply</b>
+            <b>internal_PowerSupply</b>
           </p>
           <div class="part-object-sysmlblock"></div>
           <p class="childdiagram"></p>
         </div>
       </foreignObject>
     </g>
-    <g style="" id="{BABED0CB-D86B-1768-B1B0-396CD08C174E}" transform="translate(192, 268)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{6f19d36d-136b-86c6-b7b2-e063330f9d7a}">
+    <g style="" id="{BABED0CB-D86B-1768-B1B0-396CD08C174E}" transform="translate(192, 268)" class="element uml-Class ds-unmodified diag-highlight" data-diagram-object-guid="{6f19d36d-136b-86c6-b7b2-e063330f9d7a}">
       <rect x="0" y="0" width="109" height="124" style="" class="main-shape" />
       <foreignObject width="109" height="124" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
@@ -520,14 +520,14 @@
                 <i>parts</i>
               </p>
               <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:Microcontroller</p>
-              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:ECU_PowerSupply</p>
+              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:internal_PowerSupply</p>
             </div>
           </div>
           <p class="childdiagram"></p>
         </div>
       </foreignObject>
     </g>
-    <g style="" id="{A5438FE4-9147-F8C2-B78D-3025786219FC}" transform="translate(53, 560)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{ab66348c-79c3-e974-6ec8-c12371e90f48}">
+    <g style="" id="{A5438FE4-9147-F8C2-B78D-3025786219FC}" transform="translate(53, 560)" class="element uml-Class ds-unmodified diag-highlight" data-diagram-object-guid="{ab66348c-79c3-e974-6ec8-c12371e90f48}">
       <rect x="0" y="0" width="90" height="70" style="" class="main-shape" />
       <foreignObject width="90" height="70" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
@@ -542,7 +542,7 @@
         </div>
       </foreignObject>
     </g>
-    <g style="" id="{B2784DB4-882F-CD05-B292-27F0EB6A13A8}" transform="translate(106, 432)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{b2674615-d111-4f23-a93a-4b76a97654fa}">
+    <g style="" id="{B2784DB4-882F-CD05-B292-27F0EB6A13A8}" transform="translate(106, 432)" class="element uml-Class ds-unmodified diag-highlight" data-diagram-object-guid="{b2674615-d111-4f23-a93a-4b76a97654fa}">
       <rect x="0" y="0" width="116" height="89" style="" class="main-shape" />
       <foreignObject width="116" height="89" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
@@ -564,9 +564,24 @@
         </div>
       </foreignObject>
     </g>
-    <g style="" id="{B6EB98C8-4E04-4927-8690-57CDB9664301}" transform="translate(386, 286)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{ec1d23b1-24c8-2414-0d18-a0fd25904403}">
-      <rect x="0" y="0" width="124" height="76" style="" class="main-shape" />
-      <foreignObject width="124" height="76" transform="translate(-0.5,-0.5)">
+    <g style="" id="{8E96DEB9-C97A-4545-8B0F-5BCDE0BF2F71}" transform="translate(460, 476)" class="element uml-Class ds-new ds-new diag-highlight" data-diagram-object-guid="{e9adfe23-b435-9ca4-2f29-e1a1ae8abe4e}">
+      <rect x="0" y="0" width="90" height="70" style="" class="main-shape" />
+      <foreignObject width="90" height="70" transform="translate(-0.5,-0.5)">
+        <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
+          <p class="text-center text-ellipsis text-stereotype" style="margin:0px;">
+            <span class="stereotype part-object-stereotype" xmlns="http://www.w3.org/1999/xhtml">block</span>
+          </p>
+          <p class="text-center part-object-name" style="margin-top:0px;margin-bottom:2px;text-decoration:none;">
+            <b>Diagnostics</b>
+          </p>
+          <div class="part-object-sysmlblock"></div>
+          <p class="childdiagram"></p>
+        </div>
+      </foreignObject>
+    </g>
+    <g style="" id="{B6EB98C8-4E04-4927-8690-57CDB9664301}" transform="translate(386, 286)" class="element uml-Class ds-subelementmodified diag-highlight" data-diagram-object-guid="{ec1d23b1-24c8-2414-0d18-a0fd25904403}">
+      <rect x="0" y="0" width="124" height="124" style="" class="main-shape" />
+      <foreignObject width="124" height="124" transform="translate(-0.5,-0.5)">
         <div class="fo-body text-content" xmlns="http://www.w3.org/1999/xhtml">
           <p class="text-center text-ellipsis text-stereotype" style="margin:0px;">
             <span class="stereotype part-object-stereotype" xmlns="http://www.w3.org/1999/xhtml">block</span>
@@ -579,38 +594,51 @@
               <p class="text-center" style="margin:0; margin-top:4px;">
                 <i>ports</i>
               </p>
+              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">ps:power</p>
               <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:Intercom</p>
+            </div>
+            <div class="part-separator">
+              <p class="text-center" style="margin:0; margin-top:4px;">
+                <i>parts</i>
+              </p>
+              <p class="text-ellipsis" style="text-align:left; margin:0; margin-top:2px; margin-left:6px;">:Diagnostics</p>
             </div>
           </div>
           <p class="childdiagram"></p>
         </div>
       </foreignObject>
     </g>
-    <g id="{974F03C0-12EC-B9A4-99E3-CE1F58D4051D}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{21145907-c7cc-b022-5672-9bad73938d43}">
+    <g id="{974F03C0-12EC-B9A4-99E3-CE1F58D4051D}" class="element uml-Association ds-unmodified diag-highlight" data-diagram-object-guid="{21145907-c7cc-b022-5672-9bad73938d43}">
       <g class="main-shape">
-        <polyline class="connector" style="" points="437,286 425,241" />
-        <use style="" xlink:href="#_EAArrow2" transform="translate(420,241) rotate(345.069,5,0)" />
+        <polyline class="connector" style="" points="433,286 422,241" />
+        <use style="" xlink:href="#_EAArrow2" transform="translate(417,241) rotate(346.264,5,0)" />
       </g>
     </g>
-    <g id="{8C7404C5-BE77-17DC-AE84-819855A0DC12}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{66fee237-b740-d69a-4096-39779875318f}">
+    <g id="{ECD99A07-D696-4399-B972-B5A4D2E5AE70}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{31c66162-40f2-f9db-0c55-6915291874ad}">
+      <g class="main-shape">
+        <polyline class="connector" style="" points="492,476 469,410" />
+        <use style="" xlink:href="#_EAArrow2" transform="translate(464,410) rotate(340.787,5,0)" />
+      </g>
+    </g>
+    <g id="{8C7404C5-BE77-17DC-AE84-819855A0DC12}" class="element uml-Association ds-unmodified diag-highlight" data-diagram-object-guid="{66fee237-b740-d69a-4096-39779875318f}">
       <g class="main-shape">
         <polyline class="connector" style="" points="296,268 318,241" />
         <use style="" xlink:href="#_EAArrow2" transform="translate(313,241) rotate(39.174,5,0)" />
       </g>
     </g>
-    <g id="{AEAF5292-E3B1-94D1-A94D-BD1B3D44B2FD}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{74389325-8d49-b2a7-1aaa-70abb50e5ecd}">
+    <g id="{AEAF5292-E3B1-94D1-A94D-BD1B3D44B2FD}" class="element uml-Association ds-unmodified diag-highlight" data-diagram-object-guid="{74389325-8d49-b2a7-1aaa-70abb50e5ecd}">
       <g class="main-shape">
         <polyline class="connector" style="" points="289,437 271,392" />
         <use style="" xlink:href="#_EAArrow2" transform="translate(266,392) rotate(338.199,5,0)" />
       </g>
     </g>
-    <g id="{8D4D40A1-5258-A830-A854-E1A412DA78CB}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{a3314761-c948-398f-52ff-fc8fee9e3415}">
+    <g id="{8D4D40A1-5258-A830-A854-E1A412DA78CB}" class="element uml-Association ds-unmodified diag-highlight" data-diagram-object-guid="{a3314761-c948-398f-52ff-fc8fee9e3415}">
       <g class="main-shape">
         <polyline class="connector" style="" points="188,432 211,392" />
         <use style="" xlink:href="#_EAArrow2" transform="translate(206,392) rotate(29.899,5,0)" />
       </g>
     </g>
-    <g id="{ACDDE681-A83C-4022-A9C7-054056A62F0C}" class="element uml-Association ds-new ds-new diag-highlight" data-diagram-object-guid="{e8212cc5-03b0-25a9-e638-f99ff3e0dfe4}">
+    <g id="{ACDDE681-A83C-4022-A9C7-054056A62F0C}" class="element uml-Association ds-unmodified diag-highlight" data-diagram-object-guid="{e8212cc5-03b0-25a9-e638-f99ff3e0dfe4}">
       <g class="main-shape">
         <polyline class="connector" style="" points="117,560 139,521" />
         <use style="" xlink:href="#_EAArrow2" transform="translate(134,521) rotate(29.427,5,0)" />
